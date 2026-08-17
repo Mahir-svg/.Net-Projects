@@ -1,0 +1,36 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model BloodDonationManagementSystem.EF.Tables.Donation
+
+<h2>Add New Donation Record</h2>
+
+<form method="post">
+
+    <label>Select Donor:</label>
+    <select name="DonorId">
+        <option value="">-- Select Donor --</option>
+        @foreach (var d in ViewBag.DonorList)
+        {
+            <option value="@d.DonorId">@d.FullName (@d.BloodGroup)</option>
+        }
+    </select>
+    <br />
+
+    <label>Donation Date:</label>
+    <input type="date" name="DonationDate" />
+    <br />
+
+    <label>Volume (mL):</label>
+    <input type="number" name="VolumeMl" placeholder="e.g. 450" />
+    <br />
+
+    <label>Camp Name:</label>
+    <input type="text" name="CampName" placeholder="Enter Camp Name" />
+    <br />
+
+    <input type="submit" value="Add Donation" />
+
+</form>

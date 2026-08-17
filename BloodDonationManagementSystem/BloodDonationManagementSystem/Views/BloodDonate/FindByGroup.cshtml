@@ -1,0 +1,43 @@
+﻿<h2>Filter Donors by Blood Group</h2>
+
+<form method="get">
+    <select name="bloodGroup">
+        <option value="">-- All --</option>
+        <option value="A+">A+</option>
+        <option value="A-">A-</option>
+        <option value="B+">B+</option>
+        <option value="B-">B-</option>
+        <option value="O+">O+</option>
+        <option value="O-">O-</option>
+        <option value="AB+">AB+</option>
+        <option value="AB-">AB-</option>
+    </select>
+    <input type="submit" value="Filter" />
+</form>
+
+@if (Model.Count != 0)
+{
+    <table class="table table-bordered">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Blood Group</th>
+            <th>Contact</th>
+            <th>City</th>
+        </tr>
+        @foreach (var s in Model)
+        {
+            <tr>
+                <td>@s.DonorId</td>
+                <td>@s.FullName</td>
+                <td>@s.BloodGroup</td>
+                <td>@s.ContactNo</td>
+                <td>@s.City</td>
+            </tr>
+        }
+    </table>
+}
+else
+{
+    <span class="text-bg-danger">No Donor Found</span>
+}

@@ -1,0 +1,21 @@
+﻿
+
+<h2>Donors Sorted by Last Donation Date (Recent First)</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Blood Group</th>
+        <th>Last Donation Date</th>
+    </tr>
+    @foreach (var s in Model)
+    {
+        <tr>
+            <td>@s.DonorId</td>
+            <td>@s.FullName</td>
+            <td>@s.BloodGroup</td>
+            <td>@s.LastDonationDate</td>
+        </tr>
+    }
+</table>

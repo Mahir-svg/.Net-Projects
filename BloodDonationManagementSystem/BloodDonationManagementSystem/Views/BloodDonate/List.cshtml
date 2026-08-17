@@ -1,0 +1,58 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<a href="/BloodDonate/Create">Create Donation Form</a><br />
+<a href="/BloodDonate/FindByGroup">Filter by Blood Group</a>
+<br />
+<a href="/BloodDonate/DesendingOrder">Recent Donors</a>
+<br />
+<a href="/BloodDonate/DonationCount">Donation Counts</a>
+<br />
+<a href="/BloodDonate/TotalDonation">Total Donation</a>
+<br />
+<a href="/BloodDonate/DonationCreate">Select Donor</a>
+<br />
+
+
+@if (Model.Count != 0)
+{
+    <table class="table table-bordered">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Blood Group</th>
+            <th>Contact</th>
+            <th>City</th>
+            <th>Donation Date</th>
+            <th>Action</th>
+
+
+        </tr>
+
+        @foreach (var s in Model)
+        {
+            <tr>
+                <td>@s.DonorId</td>
+                <td>@s.FullName</td>
+                <td>@s.BloodGroup</td>
+                <td>@s.ContactNo</td>
+                <td>@s.City</td>
+                <td>@s.LastDonationDate</td>
+                <td>
+                <td>
+                    <a href="/BloodDonate/Edit/@s.DonorId">Edit</a>
+
+                    <a href="/BloodDonate/Delete/@s.DonorId">Delete</a>
+               </td>
+               
+               
+            </tr>
+        }
+    </table>
+}
+else
+{
+    <span class="text-bg-danger">No Donor Available</span>
+}

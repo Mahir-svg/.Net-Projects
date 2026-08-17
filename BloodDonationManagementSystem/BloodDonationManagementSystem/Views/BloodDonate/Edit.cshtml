@@ -1,0 +1,32 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<form method="post">
+
+    <input type="hidden" name="DonorId" value="@Model.DonorId" />
+
+    <input type="text"
+           name="FullName"
+           value="@Model.FullName" />
+
+    <input type="text"
+           name="BloodGroup"
+           value="@Model.BloodGroup" />
+
+    <input type="text"
+           name="ContactNo"
+           value="@Model.ContactNo" />
+
+    <input type="text"
+           name="City"
+           value="@Model.City" />
+
+    <input type="date"
+           name="LastDonationDate"
+           value="@Model.LastDonationDate"/>
+
+    <input type="submit" value="Update" />
+
+</form>
