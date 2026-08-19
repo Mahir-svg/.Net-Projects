@@ -1,0 +1,6 @@
+@MAPPINGwithAPI_HostAddress = http://localhost:5014
+
+GET {{MAPPINGwithAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
