@@ -1,0 +1,14 @@
+E:\.NET\InventorySystem\DataAccessLayerAPI\bin\Debug\net10.0\DataAccessLayerAPI.deps.json
+E:\.NET\InventorySystem\DataAccessLayerAPI\bin\Debug\net10.0\DataAccessLayerAPI.dll
+E:\.NET\InventorySystem\DataAccessLayerAPI\bin\Debug\net10.0\DataAccessLayerAPI.pdb
+E:\.NET\InventorySystem\DataAccessLayerAPI\obj\Debug\net10.0\DataAccessLayerAPI.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET\InventorySystem\DataAccessLayerAPI\obj\Debug\net10.0\DataAccessLayerAPI.AssemblyInfoInputs.cache
+E:\.NET\InventorySystem\DataAccessLayerAPI\obj\Debug\net10.0\DataAccessLayerAPI.AssemblyInfo.cs
+E:\.NET\InventorySystem\DataAccessLayerAPI\obj\Debug\net10.0\DataAccessLayerAPI.csproj.CoreCompileInputs.cache
+E:\.NET\InventorySystem\DataAccessLayerAPI\obj\Debug\net10.0\DataAccessLayerAPI.dll
+E:\.NET\InventorySystem\DataAccessLayerAPI\obj\Debug\net10.0\refint\DataAccessLayerAPI.dll
+E:\.NET\InventorySystem\DataAccessLayerAPI\obj\Debug\net10.0\DataAccessLayerAPI.pdb
+E:\.NET\InventorySystem\DataAccessLayerAPI\obj\Debug\net10.0\ref\DataAccessLayerAPI.dll
+E:\.NET\InventorySystem\DataAccessLayerAPI\bin\Debug\net10.0\DataAccessLayerAPI.runtimeconfig.json
+E:\.NET\InventorySystem\DataAccessLayerAPI\obj\Debug\net10.0\DataAccessLayerAPI.csproj.AssemblyReference.cache
+E:\.NET\InventorySystem\DataAccessLayerAPI\obj\Debug\net10.0\DataAccessLayerAPI.genruntimeconfig.cache

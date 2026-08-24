@@ -1,0 +1,15 @@
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\bin\Debug\net10.0\BusinessLogicLayerAPI.deps.json
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\bin\Debug\net10.0\BusinessLogicLayerAPI.dll
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\bin\Debug\net10.0\BusinessLogicLayerAPI.pdb
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\bin\Debug\net10.0\DataAccessLayerAPI.dll
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\bin\Debug\net10.0\DataAccessLayerAPI.pdb
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\obj\Debug\net10.0\BusinessLogicLayerAPI.csproj.AssemblyReference.cache
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\obj\Debug\net10.0\BusinessLogicLayerAPI.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\obj\Debug\net10.0\BusinessLogicLayerAPI.AssemblyInfoInputs.cache
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\obj\Debug\net10.0\BusinessLogicLayerAPI.AssemblyInfo.cs
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\obj\Debug\net10.0\BusinessLogicLayerAPI.csproj.CoreCompileInputs.cache
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\obj\Debug\net10.0\Business.400386FA.Up2Date
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\obj\Debug\net10.0\BusinessLogicLayerAPI.dll
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\obj\Debug\net10.0\refint\BusinessLogicLayerAPI.dll
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\obj\Debug\net10.0\BusinessLogicLayerAPI.pdb
+E:\.NET\InventorySystem\BusinessLogicLayerAPI\obj\Debug\net10.0\ref\BusinessLogicLayerAPI.dll

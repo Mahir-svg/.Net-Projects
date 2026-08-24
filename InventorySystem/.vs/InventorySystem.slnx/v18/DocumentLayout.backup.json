@@ -1,0 +1,364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\.NET\\InventorySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|e:\\.net\\inventorysystem\\dataaccesslayerapi\\repositoy\\productorderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|solutionrelative:dataaccesslayerapi\\repositoy\\productorderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|e:\\.net\\inventorysystem\\dataaccesslayerapi\\ef\\tables\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|solutionrelative:dataaccesslayerapi\\ef\\tables\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|e:\\.net\\inventorysystem\\businesslogiclayerapi\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|solutionrelative:businesslogiclayerapi\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|e:\\.net\\inventorysystem\\dataaccesslayerapi\\ef\\tables\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|solutionrelative:dataaccesslayerapi\\ef\\tables\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1341E52A-0FC3-36C3-F1D2-DC08F4D25EED}|ApplicationLayerAPI\\ApplicationLayerAPI.csproj|e:\\.net\\inventorysystem\\applicationlayerapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1341E52A-0FC3-36C3-F1D2-DC08F4D25EED}|ApplicationLayerAPI\\ApplicationLayerAPI.csproj|solutionrelative:applicationlayerapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|e:\\.net\\inventorysystem\\dataaccesslayerapi\\repositoy\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|solutionrelative:dataaccesslayerapi\\repositoy\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|e:\\.net\\inventorysystem\\dataaccesslayerapi\\repositoy\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|solutionrelative:dataaccesslayerapi\\repositoy\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1341E52A-0FC3-36C3-F1D2-DC08F4D25EED}|ApplicationLayerAPI\\ApplicationLayerAPI.csproj|e:\\.net\\inventorysystem\\applicationlayerapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1341E52A-0FC3-36C3-F1D2-DC08F4D25EED}|ApplicationLayerAPI\\ApplicationLayerAPI.csproj|solutionrelative:applicationlayerapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|e:\\.net\\inventorysystem\\businesslogiclayerapi\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|solutionrelative:businesslogiclayerapi\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1341E52A-0FC3-36C3-F1D2-DC08F4D25EED}|ApplicationLayerAPI\\ApplicationLayerAPI.csproj|e:\\.net\\inventorysystem\\applicationlayerapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1341E52A-0FC3-36C3-F1D2-DC08F4D25EED}|ApplicationLayerAPI\\ApplicationLayerAPI.csproj|solutionrelative:applicationlayerapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|e:\\.net\\inventorysystem\\businesslogiclayerapi\\models\\orderplacemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|solutionrelative:businesslogiclayerapi\\models\\orderplacemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|e:\\.net\\inventorysystem\\businesslogiclayerapi\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|solutionrelative:businesslogiclayerapi\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|e:\\.net\\inventorysystem\\businesslogiclayerapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|solutionrelative:businesslogiclayerapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|e:\\.net\\inventorysystem\\businesslogiclayerapi\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|solutionrelative:businesslogiclayerapi\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|e:\\.net\\inventorysystem\\dataaccesslayerapi\\repositoy\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|solutionrelative:dataaccesslayerapi\\repositoy\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1341E52A-0FC3-36C3-F1D2-DC08F4D25EED}|ApplicationLayerAPI\\ApplicationLayerAPI.csproj|e:\\.net\\inventorysystem\\applicationlayerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1341E52A-0FC3-36C3-F1D2-DC08F4D25EED}|ApplicationLayerAPI\\ApplicationLayerAPI.csproj|solutionrelative:applicationlayerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|e:\\.net\\inventorysystem\\businesslogiclayerapi\\models\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|solutionrelative:businesslogiclayerapi\\models\\customermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|e:\\.net\\inventorysystem\\businesslogiclayerapi\\businesslogiclayerapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{144B4CDC-4884-4DFC-C9BE-7CB3B77B1BF2}|BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj|solutionrelative:businesslogiclayerapi\\businesslogiclayerapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1341E52A-0FC3-36C3-F1D2-DC08F4D25EED}|ApplicationLayerAPI\\ApplicationLayerAPI.csproj|e:\\.net\\inventorysystem\\applicationlayerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1341E52A-0FC3-36C3-F1D2-DC08F4D25EED}|ApplicationLayerAPI\\ApplicationLayerAPI.csproj|solutionrelative:applicationlayerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|e:\\.net\\inventorysystem\\dataaccesslayerapi\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{584EF312-71A6-853B-93CA-8794AF9DE7C1}|DataAccessLayerAPI\\DataAccessLayerAPI.csproj|solutionrelative:dataaccesslayerapi\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductOrderRepo.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\Repositoy\\ProductOrderRepo.cs",
+              "RelativeDocumentMoniker": "DataAccessLayerAPI\\Repositoy\\ProductOrderRepo.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\Repositoy\\ProductOrderRepo.cs",
+              "RelativeToolTip": "DataAccessLayerAPI\\Repositoy\\ProductOrderRepo.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T13:34:12.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayerAPI\\Services\\OrderService.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\Services\\OrderService.cs",
+              "RelativeToolTip": "BusinessLogicLayerAPI\\Services\\OrderService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwDAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T13:59:34.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\ApplicationLayerAPI\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ApplicationLayerAPI\\Controllers\\ProductController.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\ApplicationLayerAPI\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ApplicationLayerAPI\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T11:00:43.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\ApplicationLayerAPI\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "ApplicationLayerAPI\\Controllers\\OrderController.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\ApplicationLayerAPI\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "ApplicationLayerAPI\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwBAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T14:31:09.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\EF\\Tables\\Product.cs",
+              "RelativeDocumentMoniker": "DataAccessLayerAPI\\EF\\Tables\\Product.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\EF\\Tables\\Product.cs",
+              "RelativeToolTip": "DataAccessLayerAPI\\EF\\Tables\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T14:12:01.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\ApplicationLayerAPI\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "ApplicationLayerAPI\\Controllers\\CustomerController.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\ApplicationLayerAPI\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "ApplicationLayerAPI\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T11:05:01.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\EF\\Tables\\Order.cs",
+              "RelativeDocumentMoniker": "DataAccessLayerAPI\\EF\\Tables\\Order.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\EF\\Tables\\Order.cs",
+              "RelativeToolTip": "DataAccessLayerAPI\\EF\\Tables\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T11:16:46.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerRepo.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\Repositoy\\CustomerRepo.cs",
+              "RelativeDocumentMoniker": "DataAccessLayerAPI\\Repositoy\\CustomerRepo.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\Repositoy\\CustomerRepo.cs",
+              "RelativeToolTip": "DataAccessLayerAPI\\Repositoy\\CustomerRepo.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T10:52:05.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayerAPI\\Services\\CustomerService.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\Services\\CustomerService.cs",
+              "RelativeToolTip": "BusinessLogicLayerAPI\\Services\\CustomerService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T10:33:53.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderRepo.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\Repositoy\\OrderRepo.cs",
+              "RelativeDocumentMoniker": "DataAccessLayerAPI\\Repositoy\\OrderRepo.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\Repositoy\\OrderRepo.cs",
+              "RelativeToolTip": "DataAccessLayerAPI\\Repositoy\\OrderRepo.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T10:52:18.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderPlaceModel.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\Models\\OrderPlaceModel.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayerAPI\\Models\\OrderPlaceModel.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\Models\\OrderPlaceModel.cs",
+              "RelativeToolTip": "BusinessLogicLayerAPI\\Models\\OrderPlaceModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T13:41:19.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayerAPI\\MappingProfile.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\MappingProfile.cs",
+              "RelativeToolTip": "BusinessLogicLayerAPI\\MappingProfile.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T10:35:00.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayerAPI\\Services\\ProductService.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\Services\\ProductService.cs",
+              "RelativeToolTip": "BusinessLogicLayerAPI\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T10:33:43.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\Models\\ProductModel.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayerAPI\\Models\\ProductModel.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\Models\\ProductModel.cs",
+              "RelativeToolTip": "BusinessLogicLayerAPI\\Models\\ProductModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T09:48:53.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductRepo.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\Repositoy\\ProductRepo.cs",
+              "RelativeDocumentMoniker": "DataAccessLayerAPI\\Repositoy\\ProductRepo.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\Repositoy\\ProductRepo.cs",
+              "RelativeToolTip": "DataAccessLayerAPI\\Repositoy\\ProductRepo.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T10:51:53.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\ApplicationLayerAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ApplicationLayerAPI\\Program.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\ApplicationLayerAPI\\Program.cs",
+              "RelativeToolTip": "ApplicationLayerAPI\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwBcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T10:48:50.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CustomerModel.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\Models\\CustomerModel.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayerAPI\\Models\\CustomerModel.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\Models\\CustomerModel.cs",
+              "RelativeToolTip": "BusinessLogicLayerAPI\\Models\\CustomerModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-21T09:49:25.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BusinessLogicLayerAPI.csproj",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj",
+              "RelativeDocumentMoniker": "BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj",
+              "ToolTip": "E:\\.NET\\InventorySystem\\BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj",
+              "RelativeToolTip": "BusinessLogicLayerAPI\\BusinessLogicLayerAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-20T10:35:57.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\ApplicationLayerAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "ApplicationLayerAPI\\appsettings.json",
+              "ToolTip": "E:\\.NET\\InventorySystem\\ApplicationLayerAPI\\appsettings.json",
+              "RelativeToolTip": "ApplicationLayerAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-20T10:39:42.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\Class1.cs",
+              "RelativeDocumentMoniker": "DataAccessLayerAPI\\Class1.cs",
+              "ToolTip": "E:\\.NET\\InventorySystem\\DataAccessLayerAPI\\Class1.cs",
+              "RelativeToolTip": "DataAccessLayerAPI\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T10:35:21.979Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
