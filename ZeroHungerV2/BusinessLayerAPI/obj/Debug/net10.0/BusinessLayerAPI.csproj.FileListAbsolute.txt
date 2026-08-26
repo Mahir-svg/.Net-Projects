@@ -1,0 +1,15 @@
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\bin\Debug\net10.0\BusinessLayerAPI.deps.json
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\bin\Debug\net10.0\BusinessLayerAPI.dll
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\bin\Debug\net10.0\BusinessLayerAPI.pdb
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\bin\Debug\net10.0\DataLayerAPI.dll
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\bin\Debug\net10.0\DataLayerAPI.pdb
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\obj\Debug\net10.0\BusinessLayerAPI.csproj.AssemblyReference.cache
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\obj\Debug\net10.0\BusinessLayerAPI.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\obj\Debug\net10.0\BusinessLayerAPI.AssemblyInfoInputs.cache
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\obj\Debug\net10.0\BusinessLayerAPI.AssemblyInfo.cs
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\obj\Debug\net10.0\BusinessLayerAPI.csproj.CoreCompileInputs.cache
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\obj\Debug\net10.0\Business.9E921CB5.Up2Date
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\obj\Debug\net10.0\BusinessLayerAPI.dll
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\obj\Debug\net10.0\refint\BusinessLayerAPI.dll
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\obj\Debug\net10.0\BusinessLayerAPI.pdb
+E:\.NET\ZeroHungerV2\BusinessLayerAPI\obj\Debug\net10.0\ref\BusinessLayerAPI.dll

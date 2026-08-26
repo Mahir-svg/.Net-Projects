@@ -1,0 +1,358 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\.NET\\ZeroHungerV2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D09C1B25-D7D7-3199-D997-585625847E50}|DataLayerAPI\\DataLayerAPI.csproj|e:\\.net\\zerohungerv2\\datalayerapi\\repository\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D09C1B25-D7D7-3199-D997-585625847E50}|DataLayerAPI\\DataLayerAPI.csproj|solutionrelative:datalayerapi\\repository\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|e:\\.net\\zerohungerv2\\businesslayerapi\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|solutionrelative:businesslayerapi\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|e:\\.net\\zerohungerv2\\businesslayerapi\\services\\requestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|solutionrelative:businesslayerapi\\services\\requestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|e:\\.net\\zerohungerv2\\applicationlayer\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|solutionrelative:applicationlayer\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D09C1B25-D7D7-3199-D997-585625847E50}|DataLayerAPI\\DataLayerAPI.csproj|e:\\.net\\zerohungerv2\\datalayerapi\\repository\\requestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D09C1B25-D7D7-3199-D997-585625847E50}|DataLayerAPI\\DataLayerAPI.csproj|solutionrelative:datalayerapi\\repository\\requestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|e:\\.net\\zerohungerv2\\applicationlayer\\controllers\\ngocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|solutionrelative:applicationlayer\\controllers\\ngocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D09C1B25-D7D7-3199-D997-585625847E50}|DataLayerAPI\\DataLayerAPI.csproj|e:\\.net\\zerohungerv2\\datalayerapi\\repository\\resturantrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D09C1B25-D7D7-3199-D997-585625847E50}|DataLayerAPI\\DataLayerAPI.csproj|solutionrelative:datalayerapi\\repository\\resturantrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|e:\\.net\\zerohungerv2\\businesslayerapi\\model\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|solutionrelative:businesslayerapi\\model\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|e:\\.net\\zerohungerv2\\applicationlayer\\controllers\\requestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|solutionrelative:applicationlayer\\controllers\\requestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|e:\\.net\\zerohungerv2\\businesslayerapi\\model\\requestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|solutionrelative:businesslayerapi\\model\\requestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|e:\\.net\\zerohungerv2\\businesslayerapi\\model\\requestmodel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|solutionrelative:businesslayerapi\\model\\requestmodel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|e:\\.net\\zerohungerv2\\businesslayerapi\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|solutionrelative:businesslayerapi\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|e:\\.net\\zerohungerv2\\businesslayerapi\\services\\resturantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|solutionrelative:businesslayerapi\\services\\resturantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|e:\\.net\\zerohungerv2\\applicationlayer\\controllers\\resturantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|solutionrelative:applicationlayer\\controllers\\resturantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|e:\\.net\\zerohungerv2\\businesslayerapi\\model\\resturantmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|solutionrelative:businesslayerapi\\model\\resturantmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|e:\\.net\\zerohungerv2\\businesslayerapi\\businesslayerapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1EDEA094-EC06-C48B-0860-F34B364BA9B5}|BusinessLayerAPI\\BusinessLayerAPI.csproj|solutionrelative:businesslayerapi\\businesslayerapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|e:\\.net\\zerohungerv2\\applicationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|solutionrelative:applicationlayer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|e:\\.net\\zerohungerv2\\applicationlayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|solutionrelative:applicationlayer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|e:\\.net\\zerohungerv2\\applicationlayer\\applicationlayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BB8C1324-F9AE-7A64-054A-AD97015D61F0}|ApplicationLayer\\ApplicationLayer.csproj|solutionrelative:applicationlayer\\applicationlayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D09C1B25-D7D7-3199-D997-585625847E50}|DataLayerAPI\\DataLayerAPI.csproj|e:\\.net\\zerohungerv2\\datalayerapi\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D09C1B25-D7D7-3199-D997-585625847E50}|DataLayerAPI\\DataLayerAPI.csproj|solutionrelative:datalayerapi\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeModel.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Model\\EmployeeModel.cs",
+              "RelativeDocumentMoniker": "BusinessLayerAPI\\Model\\EmployeeModel.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Model\\EmployeeModel.cs",
+              "RelativeToolTip": "BusinessLayerAPI\\Model\\EmployeeModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T19:17:09.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NGOcontroller.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\Controllers\\NGOcontroller.cs",
+              "RelativeDocumentMoniker": "ApplicationLayer\\Controllers\\NGOcontroller.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\Controllers\\NGOcontroller.cs",
+              "RelativeToolTip": "ApplicationLayer\\Controllers\\NGOcontroller.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T20:25:39.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeRepo.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\DataLayerAPI\\Repository\\EmployeeRepo.cs",
+              "RelativeDocumentMoniker": "DataLayerAPI\\Repository\\EmployeeRepo.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\DataLayerAPI\\Repository\\EmployeeRepo.cs*",
+              "RelativeToolTip": "DataLayerAPI\\Repository\\EmployeeRepo.cs*",
+              "ViewState": "AgIAADcAAAAAAAAAAAAIwEQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T19:14:28.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "ApplicationLayer\\Controllers\\EmployeeController.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "ApplicationLayer\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwEsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T19:43:01.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RequestRepo.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\DataLayerAPI\\Repository\\RequestRepo.cs",
+              "RelativeDocumentMoniker": "DataLayerAPI\\Repository\\RequestRepo.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\DataLayerAPI\\Repository\\RequestRepo.cs",
+              "RelativeToolTip": "DataLayerAPI\\Repository\\RequestRepo.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAYwDcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T08:05:15.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "BusinessLayerAPI\\Services\\EmployeeService.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "BusinessLayerAPI\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAIwEcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T19:18:03.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RequestService.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Services\\RequestService.cs",
+              "RelativeDocumentMoniker": "BusinessLayerAPI\\Services\\RequestService.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Services\\RequestService.cs",
+              "RelativeToolTip": "BusinessLayerAPI\\Services\\RequestService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAIwDkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T08:10:23.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResturantRepo.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\DataLayerAPI\\Repository\\ResturantRepo.cs",
+              "RelativeDocumentMoniker": "DataLayerAPI\\Repository\\ResturantRepo.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\DataLayerAPI\\Repository\\ResturantRepo.cs",
+              "RelativeToolTip": "DataLayerAPI\\Repository\\ResturantRepo.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T19:01:56.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RequestController.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\Controllers\\RequestController.cs",
+              "RelativeDocumentMoniker": "ApplicationLayer\\Controllers\\RequestController.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\Controllers\\RequestController.cs",
+              "RelativeToolTip": "ApplicationLayer\\Controllers\\RequestController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAywBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T08:23:44.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RequestModel.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Model\\RequestModel.cs",
+              "RelativeDocumentMoniker": "BusinessLayerAPI\\Model\\RequestModel.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Model\\RequestModel.cs",
+              "RelativeToolTip": "BusinessLayerAPI\\Model\\RequestModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T08:09:59.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ResturantService.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Services\\ResturantService.cs",
+              "RelativeDocumentMoniker": "BusinessLayerAPI\\Services\\ResturantService.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Services\\ResturantService.cs",
+              "RelativeToolTip": "BusinessLayerAPI\\Services\\ResturantService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwBwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T19:17:46.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "BusinessLayerAPI\\MappingProfile.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\MappingProfile.cs",
+              "RelativeToolTip": "BusinessLayerAPI\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T18:49:12.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RequestModel1.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Model\\RequestModel1.cs",
+              "RelativeDocumentMoniker": "BusinessLayerAPI\\Model\\RequestModel1.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Model\\RequestModel1.cs",
+              "RelativeToolTip": "BusinessLayerAPI\\Model\\RequestModel1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T20:33:11.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ResturantController.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\Controllers\\ResturantController.cs",
+              "RelativeDocumentMoniker": "ApplicationLayer\\Controllers\\ResturantController.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\Controllers\\ResturantController.cs",
+              "RelativeToolTip": "ApplicationLayer\\Controllers\\ResturantController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAzwBQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T19:37:33.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ResturantModel.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Model\\ResturantModel.cs",
+              "RelativeDocumentMoniker": "BusinessLayerAPI\\Model\\ResturantModel.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\Model\\ResturantModel.cs",
+              "RelativeToolTip": "BusinessLayerAPI\\Model\\ResturantModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T19:16:31.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BusinessLayerAPI.csproj",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\BusinessLayerAPI.csproj",
+              "RelativeDocumentMoniker": "BusinessLayerAPI\\BusinessLayerAPI.csproj",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\BusinessLayerAPI\\BusinessLayerAPI.csproj",
+              "RelativeToolTip": "BusinessLayerAPI\\BusinessLayerAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-24T18:50:14.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\Program.cs",
+              "RelativeDocumentMoniker": "ApplicationLayer\\Program.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\Program.cs",
+              "RelativeToolTip": "ApplicationLayer\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T18:58:45.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\appsettings.json",
+              "RelativeDocumentMoniker": "ApplicationLayer\\appsettings.json",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\appsettings.json",
+              "RelativeToolTip": "ApplicationLayer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-24T18:52:28.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApplicationLayer.csproj",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\ApplicationLayer.csproj",
+              "RelativeDocumentMoniker": "ApplicationLayer\\ApplicationLayer.csproj",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\ApplicationLayer\\ApplicationLayer.csproj",
+              "RelativeToolTip": "ApplicationLayer\\ApplicationLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-24T18:50:24.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\.NET\\ZeroHungerV2\\DataLayerAPI\\Class1.cs",
+              "RelativeDocumentMoniker": "DataLayerAPI\\Class1.cs",
+              "ToolTip": "E:\\.NET\\ZeroHungerV2\\DataLayerAPI\\Class1.cs",
+              "RelativeToolTip": "DataLayerAPI\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T18:49:41.232Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

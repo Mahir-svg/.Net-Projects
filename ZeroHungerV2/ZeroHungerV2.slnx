@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ApplicationLayer/ApplicationLayer.csproj" />
+  <Project Path="BusinessLayerAPI/BusinessLayerAPI.csproj" />
+  <Project Path="DataLayerAPI/DataLayerAPI.csproj" />
+</Solution>

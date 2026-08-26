@@ -1,0 +1,14 @@
+E:\.NET\ZeroHungerV2\DataLayerAPI\bin\Debug\net10.0\DataLayerAPI.deps.json
+E:\.NET\ZeroHungerV2\DataLayerAPI\bin\Debug\net10.0\DataLayerAPI.dll
+E:\.NET\ZeroHungerV2\DataLayerAPI\bin\Debug\net10.0\DataLayerAPI.pdb
+E:\.NET\ZeroHungerV2\DataLayerAPI\obj\Debug\net10.0\DataLayerAPI.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET\ZeroHungerV2\DataLayerAPI\obj\Debug\net10.0\DataLayerAPI.AssemblyInfoInputs.cache
+E:\.NET\ZeroHungerV2\DataLayerAPI\obj\Debug\net10.0\DataLayerAPI.AssemblyInfo.cs
+E:\.NET\ZeroHungerV2\DataLayerAPI\obj\Debug\net10.0\DataLayerAPI.csproj.CoreCompileInputs.cache
+E:\.NET\ZeroHungerV2\DataLayerAPI\obj\Debug\net10.0\DataLayerAPI.dll
+E:\.NET\ZeroHungerV2\DataLayerAPI\obj\Debug\net10.0\refint\DataLayerAPI.dll
+E:\.NET\ZeroHungerV2\DataLayerAPI\obj\Debug\net10.0\DataLayerAPI.pdb
+E:\.NET\ZeroHungerV2\DataLayerAPI\obj\Debug\net10.0\ref\DataLayerAPI.dll
+E:\.NET\ZeroHungerV2\DataLayerAPI\bin\Debug\net10.0\DataLayerAPI.runtimeconfig.json
+E:\.NET\ZeroHungerV2\DataLayerAPI\obj\Debug\net10.0\DataLayerAPI.csproj.AssemblyReference.cache
+E:\.NET\ZeroHungerV2\DataLayerAPI\obj\Debug\net10.0\DataLayerAPI.genruntimeconfig.cache
